@@ -1,24 +1,18 @@
 //! Independent colour/rectangle observation, never a runtime offset readback.
-use super::*;
+use super::{physical_px, PlatformPulseScrollJourneyFailure, RecentActivityScrollGeometry};
 use crate::external_observation::NativeClientPixelCapture;
 
-pub(super) fn at_offset(frame: &VisibleScrollFrame, offset: f64, dpi: u32) -> bool {
-    let geometry = RecentActivityScrollGeometry;
-    (i64::from(frame.thumb_top_px) - physical_px(geometry.thumb_top_points(offset), dpi)).abs() <= 3
-        && (i64::from(frame.thumb_length_px) - physical_px(geometry.thumb_length_points(), dpi))
-            .abs()
-            <= 3
-}
-
-pub(in crate::product_process::scroll_progression) fn observed(
+pub(super) fn observed(
     pixels: &NativeClientPixelCapture,
     dpi: u32,
     strip: [u32; 4],
-) -> Result<(u32, u32), Failure> {
+) -> Result<(u32, u32), PlatformPulseScrollJourneyFailure> {
     let region = RecentActivityScrollGeometry.viewport_points();
     let column = physical_px(region[0] + region[2] - 6.0, dpi) as u32 - strip[0];
     if column >= pixels.width() {
-        return Err(Failure::InputDelivery("thumb column outside timing strip"));
+        return Err(PlatformPulseScrollJourneyFailure::InputDelivery(
+            "thumb column outside observed region",
+        ));
     }
     let mut best = (0, 0);
     let mut start = None;
@@ -48,8 +42,8 @@ pub(in crate::product_process::scroll_progression) fn observed(
         }
     }
     if best.1 < 24 {
-        return Err(Failure::InputDelivery(
-            "complete visible thumb absent from timing capture",
+        return Err(PlatformPulseScrollJourneyFailure::InputDelivery(
+            "complete visible thumb absent from observed region",
         ));
     }
     Ok((strip[1] + best.0, best.1))
