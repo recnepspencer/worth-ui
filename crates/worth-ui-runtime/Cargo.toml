@@ -24,8 +24,8 @@ certification-support = [
 
 [dependencies]
 notify = { workspace = true }
-worth-foundational = { path = "../../../../crates/worth-foundational" }
-worth-proof = { path = "../../../../crates/worth-proof" }
+worth-foundational = { workspace = true }
+worth-proof = { workspace = true }
 worth-ui-dsl = { path = "../worth-ui-dsl" }
 worth-ui-inspection = { path = "../worth-ui-inspection" }
 worth-ui-query-binding = { path = "../worth-ui-query-binding" }

@@ -19,12 +19,12 @@ workspace = true
 [dependencies]
 serde.workspace = true
 sha2.workspace = true
-worth-foundational = { path = "../../../../crates/worth-foundational" }
+worth-foundational = { workspace = true }
 worth-proof.workspace = true
 worth-ui-host-contract = { path = "../worth-ui-host-contract" }
-worth-query = { path = "../../../worth-query/crates/worth-query" }
-worth-query-decl = { path = "../../../worth-query/crates/worth-query-decl" }
-worth-query-host = { path = "../../../worth-query/crates/worth-query-host" }
+worth-query = { workspace = true }
+worth-query-decl = { workspace = true }
+worth-query-host = { workspace = true }
 worth-relational.workspace = true
 worth-runtime-bridge.workspace = true
 worth-signal.workspace = true
@@ -32,5 +32,5 @@ worth-signal.workspace = true
 [dev-dependencies]
 serde_json.workspace = true
 worth-ui-host-contract = { path = "../worth-ui-host-contract", features = ["certification-construction"] }
-worth-query-host = { path = "../../../worth-query/crates/worth-query-host" }
+worth-query-host = { workspace = true }
 worth-runtime-bridge = { workspace = true }

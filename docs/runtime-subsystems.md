@@ -384,4 +384,4 @@ second data path.
 - [Hot rebind](./hot-rebind.md)
 - [Application inspection](./inspection.md)
 - [Visual inspection](./visual-inspection.md)
-- [Worth Query AI README](../../worth-query/docs/AI_README.md)
+- [Worth Query AI README](https://github.com/recnepspencer/worth/blob/905b16625281862f221d02f968803b136cb637c0/workspaces/worth-query/docs/AI_README.md)

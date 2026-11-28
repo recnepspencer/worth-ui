@@ -285,7 +285,7 @@ qualified color-emoji face. It reads logical and ink bounds from the qualified l
 measurement; application code does not configure atlas pages, raster sources, or upload policy.
 
 ```powershell
-cargo run --manifest-path workspaces/worth-ui/Cargo.toml -p worth-ui --example text_platform
+cargo run --manifest-path Cargo.toml -p worth-ui --example text_platform
 ```
 
 See [text_platform.rs](../crates/worth-ui/examples/text_platform.rs) for the complete compiling

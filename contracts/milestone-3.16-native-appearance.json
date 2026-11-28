@@ -30,11 +30,11 @@
     "UiHostAppearanceMechanicFamily"
   ],
   "live_owners": {
-    "consumed_fact_index": "workspaces/worth-ui/crates/worth-ui-runtime/src/graph/indexes/fact/index.rs",
-    "mounted_preview": "workspaces/worth-ui/crates/worth-ui-host-contract/src/mounted_projection/preview.rs",
-    "runtime_appearance_lowering": "workspaces/worth-ui/crates/worth-ui-runtime/src/mounting/projection/appearance/lowering.rs",
-    "native_appearance_translation": "workspaces/worth-ui/crates/worth-ui-host-native/src/native/presentation/appearance/command.rs",
-    "headless_appearance_translation": "workspaces/worth-ui/crates/worth-ui-host-headless/src/headless_translation/appearance/mod.rs",
-    "appearance_presentation_work": "workspaces/worth-ui/crates/worth-ui-host-contract/src/mounted_frame/appearance_work.rs"
+    "consumed_fact_index": "crates/worth-ui-runtime/src/graph/indexes/fact/index.rs",
+    "mounted_preview": "crates/worth-ui-host-contract/src/mounted_projection/preview.rs",
+    "runtime_appearance_lowering": "crates/worth-ui-runtime/src/mounting/projection/appearance/lowering.rs",
+    "native_appearance_translation": "crates/worth-ui-host-native/src/native/presentation/appearance/command.rs",
+    "headless_appearance_translation": "crates/worth-ui-host-headless/src/headless_translation/appearance/mod.rs",
+    "appearance_presentation_work": "crates/worth-ui-host-contract/src/mounted_frame/appearance_work.rs"
   }
 }

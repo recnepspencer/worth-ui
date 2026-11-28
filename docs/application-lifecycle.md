@@ -378,17 +378,17 @@ meaning.
 From the repository root:
 
 ```powershell
-cargo run --manifest-path workspaces/worth-ui/Cargo.toml -p worth-ui-platform-pulse
+cargo run --manifest-path Cargo.toml -p worth-ui-platform-pulse
 ```
 
 The no-argument workflow uses the checked-in source and sample product inputs.
 To use another isolated installation, supply existing absolute roots:
 
 ```powershell
-$sourceRoot = (Resolve-Path workspaces/worth-ui/apps/platform-pulse/app).Path
-$queryRoot = (Resolve-Path workspaces/worth-ui/apps/platform-pulse/query_samples).Path
-$intentRoot = (Resolve-Path workspaces/worth-ui/apps/platform-pulse/intent_samples).Path
-cargo run --manifest-path workspaces/worth-ui/Cargo.toml -p worth-ui-platform-pulse -- `
+$sourceRoot = (Resolve-Path apps/platform-pulse/app).Path
+$queryRoot = (Resolve-Path apps/platform-pulse/query_samples).Path
+$intentRoot = (Resolve-Path apps/platform-pulse/intent_samples).Path
+cargo run --manifest-path Cargo.toml -p worth-ui-platform-pulse -- `
   --source-root $sourceRoot --query-source-root $queryRoot --intent-source-root $intentRoot
 ```
 
@@ -466,7 +466,7 @@ evidence projected and observed both forms of cleanup externally.
 
 The historical documentation-lane baseline and its then-remaining ownership
 are recorded in
-[Milestone 3.15 documentation closeout](../../../plans/worth-ui/milestone-3.15-documentation-closeout.md).
+[Milestone 3.15 documentation closeout](../plans/milestone-3.15-documentation-closeout.md).
 
 ## Related Docs
 

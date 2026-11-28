@@ -1,0 +1,11 @@
+crates/worth-ui-host-native/assets/fonts/OFL.txt text eol=lf -whitespace
+crates/worth-ui-host-native/assets/fonts/*.ttf -text
+crates/worth-ui-host-native/profiles/*.toml text eol=lf
+crates/worth-ui-certification/tests/application_contracts/host_platform/control_points.toml text eol=lf
+tools/worth-ui-text-profile-qualification/Cargo.lock text eol=lf
+tools/worth-ui-resize-trace-qualification/Cargo.lock text eol=lf
+profiles/worth-ui-global-text-v2/**/*.toml text eol=lf -whitespace
+profiles/worth-ui-global-text-v2/**/*.json text eol=lf -whitespace
+profiles/worth-ui-global-text-v2/**/*.txt text eol=lf -whitespace
+profiles/worth-ui-global-text-v2/**/*.ttf -text
+profiles/worth-ui-global-text-v2/**/*.ttc -text

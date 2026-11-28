@@ -1,0 +1,14 @@
+/target/
+**/target/
+/target-*/
+**/target-*/
+!crates/worth-ui-inspection/src/target/
+!crates/worth-ui-inspection/src/target/**
+!crates/worth-ui-certification/tests/fixtures/topology_negative/inspection_role_purity_drift/crates/worth-ui-inspection/src/target/
+!crates/worth-ui-certification/tests/fixtures/topology_negative/inspection_role_purity_drift/crates/worth-ui-inspection/src/target/**
+plans/milestone-3.14.1-proof-ledger.lock
+
+.DS_Store
+__pycache__/
+*.pyc
+.linux-ui-notes/

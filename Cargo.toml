@@ -26,14 +26,14 @@ license = "BUSL-1.1"
 rust-version = "1.94"
 
 [workspace.dependencies]
-worth-foundational = { path = "../../crates/worth-foundational" }
-worth-proof = { path = "../../crates/worth-proof" }
-worth-query = { path = "../worth-query/crates/worth-query" }
-worth-query-decl = { path = "../worth-query/crates/worth-query-decl" }
-worth-query-host = { path = "../worth-query/crates/worth-query-host" }
-worth-relational = { path = "../../crates/worth-relational" }
-worth-runtime-bridge = { path = "../../crates/worth-runtime-bridge" }
-worth-signal = { path = "../../crates/worth-signal" }
+worth-foundational = { git = "https://github.com/recnepspencer/worth.git", rev = "905b16625281862f221d02f968803b136cb637c0" }
+worth-proof = { git = "https://github.com/recnepspencer/worth.git", rev = "905b16625281862f221d02f968803b136cb637c0" }
+worth-query = { git = "https://github.com/recnepspencer/worth.git", rev = "905b16625281862f221d02f968803b136cb637c0" }
+worth-query-decl = { git = "https://github.com/recnepspencer/worth.git", rev = "905b16625281862f221d02f968803b136cb637c0" }
+worth-query-host = { git = "https://github.com/recnepspencer/worth.git", rev = "905b16625281862f221d02f968803b136cb637c0" }
+worth-relational = { git = "https://github.com/recnepspencer/worth.git", rev = "905b16625281862f221d02f968803b136cb637c0" }
+worth-runtime-bridge = { git = "https://github.com/recnepspencer/worth.git", rev = "905b16625281862f221d02f968803b136cb637c0" }
+worth-signal = { git = "https://github.com/recnepspencer/worth.git", rev = "905b16625281862f221d02f968803b136cb637c0" }
 
 worth-ui-dsl = { path = "crates/worth-ui-dsl" }
 worth-ui-runtime = { path = "crates/worth-ui-runtime" }

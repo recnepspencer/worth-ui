@@ -24,10 +24,10 @@ worth-ui-runtime = { path = "../worth-ui-runtime" }
 worth-ui-dsl = { path = "../worth-ui-dsl" }
 
 [dev-dependencies]
-worth-foundational = { path = "../../../../crates/worth-foundational" }
-worth-relational = { path = "../../../../crates/worth-relational" }
-worth-runtime-bridge = { path = "../../../../crates/worth-runtime-bridge" }
-worth-signal = { path = "../../../../crates/worth-signal" }
+worth-foundational = { workspace = true }
+worth-relational = { workspace = true }
+worth-runtime-bridge = { workspace = true }
+worth-signal = { workspace = true }
 worth-ui-query-binding = { path = "../worth-ui-query-binding", features = ["certification-construction"] }
 worth-ui-runtime = { path = "../worth-ui-runtime", features = ["certification-support"] }
 worth-ui-host-headless = { path = "../worth-ui-host-headless" }

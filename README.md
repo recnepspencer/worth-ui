@@ -1,6 +1,8 @@
 # Worth UI Workspace
 
-> **Parked (2026-11-20).** Worth UI is parked by user ruling and does not build: `worth-ui-query-binding` and `worth-ui-certification` still depend on the retired `worth-query` engine. Migration to `worth-query-host` is tracked in [#262](https://github.com/recnepspencer/worth/issues/262).
+Extracted from [recnepspencer/worth@905b16625281862f221d02f968803b136cb637c0](https://github.com/recnepspencer/worth/tree/905b16625281862f221d02f968803b136cb637c0/workspaces/worth-ui). The workspace pins its Worth dependencies to that revision.
+
+The upstream revision has retired the `worth-query` package. Full workspace Cargo resolution and lockfile regeneration are blocked pending the [Query host migration](https://github.com/recnepspencer/worth/issues/262). UI qualification scripts use the standalone layout (`crates/`, `apps/`, `plans/`, and `tools/`).
 
 This workspace is the dedicated home for the Worth UI product facade,
 DSL-to-runtime application lifecycle, Query binding edge, host contract,
@@ -22,7 +24,7 @@ native and headless mechanics, and certification surfaces.
 
 The longer contributor orientation is
 [docs/worth-ui-readme.md](./docs/worth-ui-readme.md). Roadmap and milestone
-specifications remain under `plans/worth-ui` at the repository root.
+specifications remain under `plans` at the repository root.
 
 ## Dependency Direction
 
@@ -45,8 +47,6 @@ specifications remain under `plans/worth-ui` at the repository root.
   and the one-shot platform binding. It is the sole native-display entrypoint.
 - `worth-ui-certification` proves the public lifecycle and structural
   anti-bypass boundaries through production facades.
-- The root Worth workspace should not treat these crates as ordinary
-  top-level members once this nested workspace owns them.
 
 For projected product data, install Query through the public host contract,
 register the returned shape-specific projection on `WorthUi::app()`, and feed

@@ -4,7 +4,7 @@
   "entries": [
     {
       "family": "static-paint authority",
-      "glob": "workspaces/worth-ui/**/*.rs",
+      "glob": "**/*.rs",
       "literal": "ComponentStaticPaintContract",
       "original_baseline": 51,
       "gate_zero_remaining": 50,
@@ -14,7 +14,7 @@
     },
     {
       "family": "bootstrap component token dependencies",
-      "glob": "workspaces/worth-ui/**/*.rs",
+      "glob": "**/*.rs",
       "literal": "with_theme_token_dependency",
       "original_baseline": 10,
       "gate_zero_remaining": 10,
@@ -24,7 +24,7 @@
     },
     {
       "family": "string-backed ThemeColorValue",
-      "glob": "workspaces/worth-ui/**/*.rs",
+      "glob": "**/*.rs",
       "literal": "ThemeColorValue",
       "original_baseline": 96,
       "gate_zero_remaining": 99,
@@ -34,7 +34,7 @@
     },
     {
       "family": "Pulse Unicode icon text",
-      "glob": "workspaces/worth-ui/**/*.rs",
+      "glob": "**/*.rs",
       "literal": "portal_icon_text",
       "original_baseline": 6,
       "gate_zero_remaining": 6,
@@ -44,7 +44,7 @@
     },
     {
       "family": "direct token publication",
-      "glob": "workspaces/worth-ui/**/*.rs",
+      "glob": "**/*.rs",
       "literal": "UiNativeThemeTokenValueChange",
       "original_baseline": 20,
       "gate_zero_remaining": 20,
@@ -54,7 +54,7 @@
     },
     {
       "family": "legacy changed-node selection",
-      "glob": "workspaces/worth-ui/**/*.rs",
+      "glob": "**/*.rs",
       "literal": "changed_graph_nodes",
       "original_baseline": 46,
       "gate_zero_remaining": 46,
